@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_counter" model="ir.actions.client">
+        <field name="name">Contador</field>
+        <field name="tag">owl_course.counter</field>
+    </record>
+
+    <menuitem
+            id="menu_contador"
+            name="Contador"
+            parent="menu_course_root"
+            action="owl_course.action_counter"
+            sequence="12"
+    />
+</odoo>

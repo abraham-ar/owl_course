@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_posts" model="ir.actions.client">
+        <field name="name">Posts</field>
+        <field name="tag">posts</field>
+    </record>
+
+    <menuitem
+            id="menu_posts"
+            name="Posts"
+            parent="menu_course_root"
+            action="owl_course.action_posts"
+    />
+</odoo>
