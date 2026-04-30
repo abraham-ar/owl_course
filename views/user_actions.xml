@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="action_user_list" model="ir.actions.client">
+        <field name="name">Lista de usuarios</field>
+        <field name="tag">owl_course.user_list</field>
+    </record>
+
+    <menuitem
+            id="menu_user_list"
+            name="Lista de usuarios"
+            parent="menu_course_root"
+            action="owl_course.action_user_list"
+            sequence="11"
+    />
+</odoo>
